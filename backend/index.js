@@ -19,7 +19,7 @@ app.use(express.json());
 app.use(express.urlencoded({extended:true}));
 app.use(cookieParser());
 const corsOptions = {
-    origin: 'https://job-portal-full-stack-nrmf71o8u.vercel.app/',
+    origin: 'https://job-portal-full-stack-nrmf71o8u.vercel.app',
     credentials: true
 }
 app.use(cors(corsOptions));

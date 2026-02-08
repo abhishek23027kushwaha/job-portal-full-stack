@@ -27,7 +27,7 @@ import ProtectedRoute from './components/admin/ProtectedRoute'
 import AuthenticatedRoute from './components/AuthenticatedRoute'
 import PublicRoute from './components/PublicRoute'
 
-export const API_URL = "https://job-portal-full-stack-8j7k.onrender.com/"
+export const API_URL = "https://job-portal-full-stack-8j7k.onrender.com"
 
 const App = () => {
   const location = useLocation();
